@@ -1,0 +1,23 @@
+{
+  "name": "mcp-node-sse-demo",
+  "version": "1.0.0",
+  "description": "一个使用 Node.js 和 MCP 官方库开发的简单 MCP 服务器程序，支持 SSE（Server-Sent Events）传输方式",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sse",
+    "server-sent-events"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "express": "^4.18.2",
+    "zod": "^3.22.4"
+  }
+}
