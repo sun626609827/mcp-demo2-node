@@ -2,6 +2,10 @@
 
 这是一个使用 Node.js 和 MCP 官方库开发的简单 MCP 服务器程序，支持 SSE（Server-Sent Events）传输方式。
 
+## 仓库地址
+
+GitHub: [https://github.com/sun626609827/mcp-demo2-node](https://github.com/sun626609827/mcp-demo2-node)
+
 ## 安装依赖
 
 ```bash
